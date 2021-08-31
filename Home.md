@@ -2,8 +2,9 @@ Welcome to the programming-know-how wiki!
 
 GitHub: Getting Started
 
-# Centralized Source Code Management - Subversion (SVN)
 # Distributed Version Control - Git, GitHub
+
+Note - Centralized Source Code Management - Subversion (SVN)
 
 ## States of Git
 Committed - The data is stored in local database
